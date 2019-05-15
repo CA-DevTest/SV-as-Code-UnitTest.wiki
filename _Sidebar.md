@@ -5,7 +5,6 @@
 + [Features](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Features)
 + [Pre-requisites](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Pre-requisites)
 + [Quick Start Guide](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Quick-Start-Guide)
-+ [Release Notes](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Release-Notes)
 
 ## Code Library
 + [Overview](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Overview)
