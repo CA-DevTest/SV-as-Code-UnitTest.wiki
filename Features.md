@@ -1,6 +1,6 @@
 **SV-as-Code includes the following key features:**
 
-_**Virtualizing single/multiple virtual services for a test case.**_
+_**Virtualizing single or multiple virtual services for a test case.**_
 
 Lets you create one or more multiple virtual services for a single test case
 
@@ -8,34 +8,34 @@ _**Virtualizing services at class and method scope level**_
 
 Lets you create virtual service with class rules and method rules
 
-_**Virtual Services from Request/Response pair.**_
+_**Virtual Services from Request/Response pair**_
 
-SV-as-Code lets you gather transactions for virtual service created from request/response pairs.
+SV-as-Code lets you gather transactions for virtual services created from request/response pairs.
 
-_**Virtual Services from Virtual service model(.vsm).**_
+_**Virtual Services from Virtual service model(.vsm)**_
 
-After virtualization, a VSM must be deployed to the VSE. The VSM defines how behavior patterns get used and query the service image to determine how to respond. The VSM knows how to navigate the service image.
+After virtualization, a VSM must be deployed to the VSE. The VSM defines as how behavior patterns are used and query the service image to determine how to respond. The VSM knows how to navigate the service image.
 SV-as-Code lets you gather transactions for virtual service deployed from virtual service model file.
 
-_**Virtual Services from recording session file(.vrs).**_
+_**Virtual Services from recording session file(.vrs)**_
 
-SV-as-Code lets you gather transactions for virtual service of non-HTTP mode i.e. VRS files.
+SV-as-Code lets you gather transactions for virtual service of non-HTTP mode, that is, VRS files.
 
-_**Virtual Services from raw traffic file.**_
+_**Virtual Services from raw traffic file**_
 
 SV-as-Code lets you gather transactions for virtual service created from raw traffic files.
 
 _**Parameterized DevTest Annotated virtual services**_
 
-Lets you define different parameters for virtual service like port, login information, etc. which refers to parameters in the response file.
+Lets you define different parameters for virtual service like port, login information, and so on, which refers to parameters in the response file.
 
-**_Virtualizing both REST and SOAP services._**
+**_Virtualizing both REST and SOAP services_**
 
-SV-as-Code supports virtualizing both REST and SOAP services to fully cover your web service virtualization.
+SV-as-Code supports virtualizing both REST and SOAP services to completely cover your web service virtualization.
 
 **_Reuse and share virtual assets across teams._**
 
-SV-as-Code also allows developers to import and export Request/Response (RR) pairs to reuse and share virtual assets across teams. This saves time by eliminating the need to create new assets from scratch.
+SV-as-Code also allows developers to import and export Request/Response (RR) pairs to reuse and share virtual assets across teams. This process saves time by eliminating the need to create new assets from scratch.
 
 
 
