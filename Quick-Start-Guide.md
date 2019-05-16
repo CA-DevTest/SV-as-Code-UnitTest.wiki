@@ -4,9 +4,9 @@ CA Service Virtualization As Code (CA SV-as-Code) is available for installation 
 
 ### Manual Setup
 
-1. Access the following URL: https://github.com/CA-DevTest/SV-as-Code.
+1. Access the following URL: https://github.com/CA-DevTest/SV-as-Code-UnitTest.
 
-   The SV-as-Code project page in GitHub opens.
+   The SV-as-Code-UnitTest project page in GitHub opens.
 2. Click `Release`.
 3. Download the zip file for the latest release. Click `Clone` to clone the project or download on the main page.
 4. Extract the downloaded `devtest-unit-test-java-<version>.zip` file.
