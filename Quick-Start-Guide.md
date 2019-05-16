@@ -1,4 +1,4 @@
-CA Service Virtualization As Code (CA SV-as-Code) is available for installation from GitHub. You can clone the example project or download the product directly from the Sv-as-Code GitHub page.
+CA Service Virtualization As Code (CA SV-as-Code) is available for installation from GitHub. You can clone the example project or download the product directly from the SV-as-Code GitHub page.
 
 ## 1. Configure the Project
 
@@ -6,13 +6,13 @@ CA Service Virtualization As Code (CA SV-as-Code) is available for installation 
 
 1. Access the following URL: https://github.com/CA-DevTest/SV-as-Code.
 
-   This opens the SV-as-Code project page in GitHub.
+   The SV-as-Code project page in GitHub opens.
 2. Click `Release`.
-3. Download the zip file for the latest release. You can also clone the project by clicking `Clone `or download on the main page.
+3. Download the zip file for the latest release. Click `Clone` to clone the project or download on the main page.
 4. Extract the downloaded `devtest-unit-test-java-<version>.zip` file.
 5. Add the `devtest-unit-test-java-<version>.jar` file in the lib directory as a dependency to your project classpath.
 
-### While creating a new project like lisa demo application. Following dependencies needs to be added along with devtest-unit-test-java in pom.xml
+### While creating a new project like lisa demo application, add the following dependencies with devtest-unit-test-java in pom.xml
 ```java
 
 <dependency>
@@ -64,7 +64,7 @@ CA Service Virtualization As Code (CA SV-as-Code) is available for installation 
  
 ## 2. Ready To Go
 
-Below is a quick sample of how to use "SV as code" in your Junit classes:
+Find a quick sample of how to use "SV as code" in your Junit classes:
 
 ```java
 @RunWith(SpringJUnit4ClassRunner.class)
@@ -91,7 +91,7 @@ public class SimpleDemo {
 }
 ```
 
-First, flag your Junit class as a Test using CA Virtual Services. This annotation will be used to refer to the CA DevTest Server :
+First, flag your Junit class as a Test using CA Virtual Services. This annotation would be used to refer to the CA DevTest Server:
 
 * **registryHost** : Registry hostname _(default value localhost)_
 * **deployServiceToVse** : Name of VSE
@@ -104,14 +104,14 @@ All of these parameters are optional. You could set values in local-svascode.pro
 @DevTestVirtualServer()
 ```
 
-Add *VirtualServices* rule as a field member of Junit class. This rule will handle *SV as Code annotations* during Junit life cycle. Rules allow very flexible addition or redefinition of the behavior of each test method in a test class
+Add *VirtualServices* rule as a field member of Junit class. This rule handles *SV as Code annotations* during Junit life cycle. Rules allow flexible addition or redefinition of the behavior of each test method in a test class.
 
 ```java
 @Rule
 public VirtualServicesRule rules = new VirtualServicesRule();
 ```
 
-Above of each test method, add virtual service annotations. This annotation should refer to the Requests/Responses folder and define virtual service configuration such as service name, listnen port, path, type of protocole
+Above of each test method, add virtual service annotations. This annotation should refer to the Requests/Responses folder and define virtual service configuration such as service name, listen port, path, and type of protocols.
 
 ```java
 @DevTestVirtualService(serviceName = "UserServiceTest-EJB3UserControlBean",
@@ -120,14 +120,14 @@ Above of each test method, add virtual service annotations. This annotation shou
 	requestDataProtocol = {@Protocol(ProtocolType.DPH_SOAP) })		
 ```
 
-It's possible to define a set of Virtual Services with Class scope. In this case, all virtual services will be deployed once at the class level.
-First, you should add Junit Class Rule as described below
+You can also define a set of Virtual Services with Class scope. In this case, all virtual services would be deployed once at the class level.
+First, you should add Junit Class Rule as mentioned
 ```java
 @ClassRule
 public static VirtualServiceClassScopeRule ruleClass= new VirtualServiceClassScopeRule();
 ```
 
-Then you could use DevTestVirtualService annotations on top of your class. 
+Use DevTestVirtualService annotations on top of your class. 
 
 ```java
 package com.ca.devtest.lisabank.demo.sv.http;
