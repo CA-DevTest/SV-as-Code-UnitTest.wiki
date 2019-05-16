@@ -30,7 +30,25 @@ Add the SV-as-Code product dependency:
 	</dependency>
 
 ```
+### Gradle Setup
 
+To add SV-as-Code product dependency to your Gradle project follow these steps:
+
+Modify your build.gradle by adding the CA repository:
+
+```java
+repositories {
+  maven {
+    url "http://ca.bintray.com/sv"
+  }
+}
+```
+Add the CodeSV product dependency:
+```java
+dependencies {
+  compile 'com.ca.devtest.sv.devtools:devtest-unit-test-java:1.3.2'
+}
+```
 ### Manual Setup
 
 1. Access the following URL: https://github.com/CA-DevTest/SV-as-Code-UnitTest.
