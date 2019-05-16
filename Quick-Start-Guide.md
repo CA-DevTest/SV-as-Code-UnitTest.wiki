@@ -18,8 +18,11 @@ Modify your pom.xml by adding the CA repository:
 	  </repository>
 	</repositories>
 
+```
+
 Add the SV-as-Code product dependency:
 
+```java
 	<dependency>
 		<groupId>com.ca.devtest.sv.devtools</groupId>
 		<artifactId>devtest-unit-test-java</artifactId>
