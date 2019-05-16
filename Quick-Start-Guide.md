@@ -2,6 +2,32 @@ CA Service Virtualization As Code (CA SV-as-Code) is available for installation 
 
 ## 1. Configure the Project
 
+Choose from one of the setup options below to configure SV-as-Code
+
+### Maven Setup
+
+To add the SV-as-Code product dependency to your Maven project follow these steps:
+
+Modify your pom.xml by adding the CA repository:
+```java
+	<repositories>
+         <repository>
+                <id>bintray-ca-sv</id>
+                <name>bintray-ca</name>
+                <url>http://ca.bintray.com/sv</url>
+	  </repository>
+	</repositories>
+
+Add the SV-as-Code product dependency:
+
+	<dependency>
+		<groupId>com.ca.devtest.sv.devtools</groupId>
+		<artifactId>devtest-unit-test-java</artifactId>
+		<version>1.3.2</version>
+	</dependency>
+
+```
+
 ### Manual Setup
 
 1. Access the following URL: https://github.com/CA-DevTest/SV-as-Code-UnitTest.
