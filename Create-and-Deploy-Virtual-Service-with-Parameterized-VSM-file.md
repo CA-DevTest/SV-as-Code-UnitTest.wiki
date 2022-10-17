@@ -46,7 +46,7 @@ The port and the description values passed in the virtual service annotation wil
 </meta>
 
 <id>8FF615E034F311ED8AAE5C5230A69BCF</id>
-**<Documentation>${documentation}</Documentation>**
+<Documentation>${documentation}</Documentation>
 <IsInProject>true</IsInProject>
 <sig>ZWQ9NSZ0Y3Y9NSZsaXNhdj0xMC42LjAgKDEwLjYuMC4yMykmbm9kZXM9LTE2Mjc5NzUwMTQ=</sig>
 <subprocess>false</subprocess>
@@ -58,7 +58,7 @@ The port and the description values passed in the virtual service annotation wil
 
 <outputAsObject>false</outputAsObject>
 <onExceptionStep>abort</onExceptionStep>
-**<listenPort>${listenPort}</listenPort>**
+<listenPort>${listenPort}</listenPort>
 <basePath>/</basePath>
 <bindOnly>false</bindOnly>
 <useSSL>false</useSSL>
