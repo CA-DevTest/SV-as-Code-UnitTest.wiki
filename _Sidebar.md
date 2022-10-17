@@ -26,7 +26,7 @@
 + [Create and Deploy Virtual Service with WADL url](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-with-WADL-url)
 + [Create and Deploy Virtual Service with VSM/VSI file](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-with-VSM-VSI-file)
 + [Create and Deploy Virtual Service and update data and config file](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-and-update-data-and-config-file)
-+ [Create and Deploy Virtual Service with Parameterized VSM file]() 
++ [Create and Deploy Virtual Service with Parameterized VSM file](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-with-Parameterized-VSM-file) 
 + [Create and Deploy Virtual Service with Parameterized input file]()
 
 #### Version 1.3.2
