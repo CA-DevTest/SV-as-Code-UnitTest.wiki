@@ -27,7 +27,7 @@
 + [Create and Deploy Virtual Service with VSM/VSI file](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-with-VSM-VSI-file)
 + [Create and Deploy Virtual Service and update data and config file](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-and-update-data-and-config-file)
 + [Create and Deploy Virtual Service with Parameterized VSM file](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-with-Parameterized-VSM-file) 
-+ [Create and Deploy Virtual Service with Parameterized input file]()
++ [Create and Deploy Virtual Service with Parameterized input file](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-with-Parameterized-input-file)
 
 #### Version 1.3.2
 + [Create and Deploy a Virtual Service before a test ](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-a-Virtual-Service-before-a-test) 
