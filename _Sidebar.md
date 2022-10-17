@@ -19,7 +19,7 @@
 + [Create and Deploy Virtual Service with RR pair](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-with-RR-pair)
 + [Create and Deploy Virtual Service with RR pair zip file](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-with-RR-pair-zip-file)
 + [Create and Deploy Virtual Service with Swagger file](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-with-Swagger-file)
-+ [Create and Deploy Virtual Service with Swagger url]()
++ [Create and Deploy Virtual Service with Swagger url](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-with-Swagger-url)
 + [Create and Deploy Virtual Service with RAML file]()
 + [Create and Deploy Virtual Service with RAML url]()
 + [Create and Deploy Virtual Service with WADL file]()
