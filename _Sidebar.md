@@ -10,6 +10,10 @@
 + [Overview](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Overview)
 
 ### Core Functionality
+#### Version 1.4.0
++ [Create and Deploy a Virtual Service before a test](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-before-a-test)
+
+#### Version 1.3.2
 + [Create and Deploy a Virtual Service before a test ](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-a-Virtual-Service-before-a-test) 
 + [Create and Deploy a Virtual Service before any test from the class](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-a-Virtual-Service-before-any-test-from-the-class) 
 + [Create and Deploy multiple Virtual Services before a test](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-multiple-Virtual-Service-before-a-test) 
