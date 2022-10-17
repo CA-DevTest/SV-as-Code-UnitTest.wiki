@@ -16,7 +16,7 @@
 + [Create and Deploy multiple Virtual Service before a test](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-multiple-Virtual-Service-before-a--test)
 + [Create Update and Deploy Virtual Service before a test](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create,-Update-and-Deploy-Virtual-Service-before-a-test)
 + [Create, Update and Deploy Virtual Service before any test from the class](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create,-Update-and-Deploy-Virtual-Service-before-any-test-from-the-class)
-+ [Create and Deploy Virtual Service with RR pair]()
++ [Create and Deploy Virtual Service with RR pair](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-with-RR-pair)
 + [Create and Deploy Virtual Service with RR pair zip file]()
 + [Create and Deploy Virtual Service with Swagger file]()
 + [Create and Deploy Virtual Service with Swagger url]()
