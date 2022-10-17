@@ -23,7 +23,7 @@
 + [Create and Deploy Virtual Service with RAML file](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-with-RAML-file)
 + [Create and Deploy Virtual Service with RAML url](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-with-RAML-url)
 + [Create and Deploy Virtual Service with WADL file](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-with-WADL-file)
-+ [Create and Deploy Virtual Service with WADL url]()
++ [Create and Deploy Virtual Service with WADL url](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-with-WADL-url)
 + [Create and Deploy Virtual Service with VSM/VSI file]()
 + [Create and Deploy Virtual Service and update data and config file]()
 + [Create and Deploy Virtual Service with Parameterized VSM file]() 
