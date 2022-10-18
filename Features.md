@@ -1,5 +1,8 @@
 **SV-as-Code includes the following key features:**
 
+**Version 1.3.2**
+Following features are supported with annotations DevTestVirtualService, DevTestVirtualServices, DevTestVirtualServiceFromVrs and DevTestVirtualServicesFromVrs and Java API wrapped on CA DevTest Rest Invoke API 
+
 _**Virtualizing single or multiple virtual services for a test case.**_
 
 Lets you create one or more multiple virtual services for a single test case
