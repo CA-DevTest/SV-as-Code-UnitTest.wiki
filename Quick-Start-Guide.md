@@ -11,13 +11,12 @@ To add the SV-as-Code product dependency to your Maven project follow these step
 Modify your pom.xml by adding the CA repository:
 ```java
 	<repositories>
-         <repository>
-                <id>bintray-ca-sv</id>
-                <name>bintray-ca</name>
-                <url>http://ca.bintray.com/sv</url>
-	  </repository>
-	</repositories>
-
+  		<repository>
+    		<id>broadcom-artifactory</id>
+    		<name>bintray-ca</name>
+    		<url>https://packages.broadcom.com/artifactory/sv</url>
+  		</repository>
+        </repositories>
 ```
 
 Add the SV-as-Code product dependency:
@@ -26,7 +25,7 @@ Add the SV-as-Code product dependency:
 	<dependency>
 		<groupId>com.ca.devtest.sv.devtools</groupId>
 		<artifactId>devtest-unit-test-java</artifactId>
-		<version>1.3.2</version>
+		<version>1.4.0</version>
 	</dependency>
 
 ```
@@ -39,14 +38,14 @@ Modify your build.gradle by adding the CA repository:
 ```java
 repositories {
   maven {
-    url "http://ca.bintray.com/sv"
+    url "https://packages.broadcom.com/artifactory/sv"
   }
 }
 ```
 Add the CodeSV product dependency:
 ```java
 dependencies {
-  compile 'com.ca.devtest.sv.devtools:devtest-unit-test-java:1.3.2'
+  compile 'com.ca.devtest.sv.devtools:devtest-unit-test-java:1.4.0'
 }
 ```
 ### Manual Setup
@@ -84,12 +83,12 @@ dependencies {
 <dependency>
 			<groupId>org.aeonbits.owner</groupId>
 			<artifactId>owner</artifactId>
-			<version>1.0.9</version>
+			<version>1.0.12</version>
 </dependency>
 <dependency>
 			<groupId>commons-io</groupId>
 			<artifactId>commons-io</artifactId>
-			<version>2.5</version>
+			<version>2.7</version>
 </dependency>
 <dependency>
 			<groupId>org.apache.velocity</groupId>
@@ -125,6 +124,29 @@ public class SimpleDemo {
 	@Rule
 	public VirtualServicesRule rules = new VirtualServicesRule();
 
+        @DevTestVirtualServiceV3(serviceName = "UserServiceTest-EJB3UserControlBean",
+			port = "9081",
+			basePath = "/itkoExamples/EJB3UserControlBean",
+			workingFolder = "UserServiceTest/getListUser/EJB3UserControlBeanV3",
+			inputFile1 = "listUsers-req.xml",
+			inputFile2 = "listUsers-rsp.xml",
+			dataProtocolsConfig = {
+				@DataProtocolConfig(
+						typeId = "SOAPDPH"
+				)
+			}
+	)
+	@Test
+	public void getListUserV3() 
+		User[] users = bankServices.getListUser();
+		// Then
+		printUsers(users);
+		assertNotNull(users);
+		assertEquals(9, users.length);
+		User user = getUser("Admin", users);
+		assertEquals("Admin", user.getLname());
+	}
+
 	@DevTestVirtualService(serviceName = "UserServiceTest-EJB3UserControlBean",
 			port = 9080, basePath = "/itkoExamples/EJB3UserControlBean",
 			rrpairsFolder = "UserServiceTest/getListUser/EJB3UserControlBean", 
@@ -144,8 +166,21 @@ First, flag your Junit class as a Test using CA Virtual Services. This annotatio
 * **deployServiceToVse** : Name of VSE
 * **login** : CA Devtest username _(default value svpower)_
 * **password** : CA Devtest password _(default value svpower)_
+* *protocol :* Protcol to connect with Registry _(default value http)_
+* *keystore :* Keystore location required when Protocol is https
+* *keystorePasswored :* Keystore Passwored
 
-All of these parameters are optional. You could set values in local-svascode.properties file.
+All of these parameters are optional. You could set values in local-svascode.properties file file with following properties:
+
+* *devtest.vsename :* Name of VSE
+* *devtest.registry :* Registry hostname 
+* *devtest.registryUrl :* Registry url
+* *devtest.login :* CA Devtest username
+* *devtest.password :* CA Devtest password
+* *devtest.protocol :* Protocol to connect with Registry
+* *devtest.keystore :* Keystore location
+* *devtest.keystorePassword :* Keystore password
+* *devtest.undeploy.ifexists :* Flag to undeploy existing Virtual Service before deploying 
 	
 ```java
 @DevTestVirtualServer()
@@ -161,10 +196,37 @@ public VirtualServicesRule rules = new VirtualServicesRule();
 Above of each test method, add virtual service annotations. This annotation should refer to the Requests/Responses folder and define virtual service configuration such as service name, listen port, path, and type of protocols.
 
 ```java
-@DevTestVirtualService(serviceName = "UserServiceTest-EJB3UserControlBean",
+   //DevTestVirtualServiceV3 annotation which uses V3 capabilities  
+   @DevTestVirtualServiceV3(
+            serviceName = "vsV3_SSLConfig",
+            description = "Created with annotation provided for function vsV3_RRPairConfigObject",
+            port = "24778",
+            workingFolder = "v3/rrpair",
+            inputFile2 = "operation-8-req.txt",
+            inputFile1 = "operation-8-rsp.txt",
+            transportProtocolConfig = @TransportProtocolConfig(
+                    typeId = "HTTP",
+                    useGateway = false,
+                    hostHeaderPassThrough = true,
+                    recordingEndpoint = @RecordingEndpointConfig(
+                            host = "recordinghost",
+                            useSSL = true,
+                            sslConfig = @SSLConfig (
+                                    keystorePassword = "passphrase",
+                                    keystoreFile = "/Applications/CA/DevTest/webreckeys.ks",
+                                    aliasPassword = "passphrase",
+                                    alias = "lisa"
+                            )
+                    )
+            )
+    )	
+
+   //DevTestVirtualService annotation which uses DCM capabilities 
+   @DevTestVirtualService(serviceName = "UserServiceTest-EJB3UserControlBean",
 	port = 9080, basePath = "/itkoExamples/EJB3UserControlBean",
 	rrpairsFolder = "UserServiceTest/getListUser/EJB3UserControlBean", 
-	requestDataProtocol = {@Protocol(ProtocolType.DPH_SOAP) })		
+	requestDataProtocol = {@Protocol(ProtocolType.DPH_SOAP) })
+		
 ```
 
 You can also define a set of Virtual Services with Class scope. In this case, all virtual services would be deployed once at the class level.
@@ -235,6 +297,38 @@ public class VSClazzScopeSimpleDemo {
 		}
 
 	}
+
+@DevTestVirtualServiceV3(
+            serviceName = "vsV3_SSLConfig",
+            description = "Created with annotation provided for function vsV3_RRPairConfigObject",
+            port = "24778",
+            workingFolder = "v3/rrpair",
+            inputFile2 = "operation-8-req.txt",
+            inputFile1 = "operation-8-rsp.txt",
+            transportProtocolConfig = @TransportProtocolConfig(
+                    typeId = "HTTP",
+                    useGateway = false,
+                    hostHeaderPassThrough = true,
+                    recordingEndpoint = @RecordingEndpointConfig(
+                            host = "recordinghost",
+                            useSSL = true,
+                            sslConfig = @SSLConfig (
+                                    keystorePassword = "passphrase",
+                                    keystoreFile = "/Applications/CA/DevTest/webreckeys.ks",
+                                    aliasPassword = "passphrase",
+                                    alias = "lisa"
+                            )
+                    )
+            )
+    )
+    @Test
+    public void vsV3_SSLConfig(){
+         ResponseParser responseParser = HttpUtils.GET(HttpUtils.URL_FORMAT,  "https", "localhost",
+                "24778","import/test/operation-8");
+       ResponseParser vsResponseParser = HttpUtils.GET_VS_DETAILS(API_PROTOCOL, "localhost", "1505", "VSE", "V3Test.vsV3_Deploy");
+       assert (responseParser!=null);
+       assert (responseParser.getValue("$.TCEntry[0].termsType").equals("Operation 8 terms"));
+    }
 }
 ```
 
