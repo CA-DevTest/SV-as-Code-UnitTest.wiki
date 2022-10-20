@@ -1,4 +1,4 @@
-CA Service Virtualization As Code (CA SV-as-Code) is available for installation from GitHub. You can clone the example project or download the product directly from the SV-as-Code GitHub page.
+Service Virtualization As Code (SV-as-Code) is available for installation from GitHub. You can clone the example project or download the product directly from the SV-as-Code GitHub page.
 
 ## 1. Configure the Project
 
@@ -8,7 +8,7 @@ Choose from one of the setup options below to configure SV-as-Code
 
 To add the SV-as-Code product dependency to your Maven project follow these steps:
 
-Modify your pom.xml by adding the CA repository:
+Modify your pom.xml by adding the Broadcom repository:
 ```java
 	<repositories>
   		<repository>
@@ -33,7 +33,7 @@ Add the SV-as-Code product dependency:
 
 To add SV-as-Code product dependency to your Gradle project follow these steps:
 
-Modify your build.gradle by adding the CA repository:
+Modify your build.gradle by adding the Broadcom repository:
 
 ```java
 repositories {
@@ -160,12 +160,12 @@ public class SimpleDemo {
 }
 ```
 
-First, flag your Junit class as a Test using CA Virtual Services. This annotation would be used to refer to the CA DevTest Server:
+First, flag your Junit class as a Test using Virtual Services. This annotation would be used to refer to the DevTest Server:
 
 * **registryHost** : Registry hostname _(default value localhost)_
 * **deployServiceToVse** : Name of VSE
-* **login** : CA Devtest username _(default value svpower)_
-* **password** : CA Devtest password _(default value svpower)_
+* **login** : Devtest username _(default value svpower)_
+* **password** : Devtest password _(default value svpower)_
 * *protocol :* Protcol to connect with Registry _(default value http)_
 * *keystore :* Keystore location required when Protocol is https
 * *keystorePasswored :* Keystore Passwored
@@ -175,8 +175,8 @@ All of these parameters are optional. You could set values in local-svascode.pro
 * *devtest.vsename :* Name of VSE
 * *devtest.registry :* Registry hostname 
 * *devtest.registryUrl :* Registry url
-* *devtest.login :* CA Devtest username
-* *devtest.password :* CA Devtest password
+* *devtest.login :* Devtest username
+* *devtest.password :* Devtest password
 * *devtest.protocol :* Protocol to connect with Registry
 * *devtest.keystore :* Keystore location
 * *devtest.keystorePassword :* Keystore password
@@ -264,7 +264,7 @@ import com.ca.devtest.sv.devtools.junit.VirtualServiceClassScopeRule;
 
 @RunWith(SpringJUnit4ClassRunner.class)
 @SpringBootTest(classes = LisaBankClientApplication.class)
-// Mark as Test using CA Service Virtualization
+// Mark as Test using Service Virtualization
 @DevTestVirtualServer()
 // Define Virtual Service with Clazz scope => Deploy once for all methods
 @DevTestVirtualService(serviceName = "VSClazzScopeSimpleDemo",
@@ -335,4 +335,4 @@ public class VSClazzScopeSimpleDemo {
 ### More Information:
 For more code examples, see Code Library
 
-> For more information, to share ideas, or to raise issues, see the CA Service Virtualization/DevTest community page at the following URL: https://communities.ca.com/community/ca-devtest-community
+> For more information, to share ideas, or to raise issues, see the Service Virtualization/DevTest community page at the following URL: https://communities.ca.com/community/ca-devtest-community
