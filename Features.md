@@ -39,7 +39,7 @@ SV-as-Code lets you create and update Virtual Service and update data and active
 
 **Version 1.3.2**
 
-Following features are supported with annotations DevTestVirtualService, DevTestVirtualServices, DevTestVirtualServiceFromVrs and DevTestVirtualServicesFromVrs and Java API wrapped on CA DevTest Rest Invoke API 
+Following features are supported with annotations DevTestVirtualService, DevTestVirtualServices, DevTestVirtualServiceFromVrs and DevTestVirtualServicesFromVrs and Java API wrapped on DevTest Rest Invoke API 
 
 _**Virtualizing single or multiple virtual services for a test case.**_
 
