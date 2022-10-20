@@ -1,4 +1,4 @@
-These example describes creating a virtual service annotated at the test method level using VSM/VSI file and update active config and data file.
+These example describes How to create a virtual service annotated at the test method level using VSM/VSI file and update active config and data file.
 
 
 Below annotation defines rules to create virtual service before tests. 
