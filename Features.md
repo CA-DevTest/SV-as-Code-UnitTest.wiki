@@ -44,9 +44,9 @@ _**Encrypt password properties defined in property file**_
 
 SV-as-Code encrypts the devtest.password and devtest.keystorePassword properties defined in local-svascode.property file.
 
-_**Connect to DevTest configure with SSL**_
+_**Connect to DevTest configured in SSL mode**_
 
-SV-as-Code lets you connect to the DevTest configure in SSL mode by defining devtest.protocol, devtest.keystore and devtest.keystorePassword properties defined in local-svascode.property file or defined in DevTestVirtualServer annotation.
+SV-as-Code lets you connect to the DevTest configure in SSL mode by defining devtest.protocol, devtest.keystore and devtest.keystorePassword properties defined in local-svascode.property file or the parameters defined in DevTestVirtualServer annotation.
 
 **Version 1.3.2**
 
