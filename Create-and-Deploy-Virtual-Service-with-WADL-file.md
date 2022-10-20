@@ -1,5 +1,4 @@
-These example describes creating a virtual service annotated at the test method level, using RRPair, VSM/VSI files, Data files, Active Config and Swagger, Wadl, Raml files and urls.
-
+These example describes creating a virtual service annotated at the test method level, using WADL file.
 
 Below annotation defines rules to create virtual service before tests. 
 ```java 
