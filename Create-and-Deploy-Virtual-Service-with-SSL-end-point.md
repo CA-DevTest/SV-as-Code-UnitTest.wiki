@@ -1,4 +1,4 @@
-These example describes creating a virtual service annotated at the test method level using RRPair RR pair and SSL configuration.
+These example describes creating a virtual service annotated at the test method level using RR pair and SSL configuration.
 
 
 Below annotation defines rules to create virtual service before tests. 
