@@ -1,4 +1,4 @@
-Below example describes on how to create and deploy virtual service by passing values through parameters to response file.
+Below example describes how to create and deploy virtual service by passing values through parameters to response file.
 
 Add the below virtual service annotation above each test method. This annotation should refer to the Requests/Responses pair folder and define virtual service configuration such as service name, listening port, path, type of protocol and parameters. 
 
