@@ -6,4 +6,4 @@ This java annotation helps to embed Virtual Services in your source code. This a
 
 With this approach, using **Virtual Services** from your Continuous Integration platform becomes native. 
 
-Refer the Quick Start Guide to install and setup Service Virtualization As Code (SV-as-Code).
+Refer the [Quick Start Guide](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Quick-Start-Guide) to install and setup Service Virtualization As Code (SV-as-Code).
