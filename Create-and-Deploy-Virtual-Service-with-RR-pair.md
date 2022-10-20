@@ -1,4 +1,4 @@
-These example describes creating a virtual service annotated at the test method level using RRPair
+These example describes creating a virtual service annotated at the test method level using RR pair
 
 
 Below annotation defines rules to create virtual service before tests. 
