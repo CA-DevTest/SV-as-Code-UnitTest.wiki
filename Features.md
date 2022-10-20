@@ -36,6 +36,17 @@ _**Update data and active config file while creating or updating virtual service
 
 SV-as-Code lets you create and update Virtual Service and update data and active and config.
 
+_**Undeploy existing Virtual Service before deploying Virtual Service**_
+
+SV-as-Code lets you undeploy existing service and control the behaviour using property devtest.undeploy.ifexist defined in local-svascode.property file.
+
+_**Encrypt password properties defined in property file**_
+
+SV-as-Code encrypts the devtest.password and devtest.keystorePassword properties defined in local-svascode.property file.
+
+_**Connect to DevTest configure with SSL**_
+
+SV-as-Code lets you connect to the DevTest configure in SSL mode by defining devtest.protocol, devtest.keystore and devtest.keystorePassword properties defined in local-svascode.property file or defined in DevTestVirtualServer annotation.
 
 **Version 1.3.2**
 
