@@ -8,7 +8,7 @@ This section contains examples of common use cases for SV-as-Code. These example
 
 + [Create and Deploy a Virtual Service Before a Test](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-a-Virtual-Service-Before-a--Test)
 + [Create and Deploy a Virtual Service Before Any Test from the Class](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-a-Virtual-Service-before-any-test-from-the--class)
-+ [Create and Deploy multiple Virtual Service Before a Test](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-multiple-Virtual-Service-before-a--test)
++ [Create and Deploy Multiple Virtual Services Before a Test](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-multiple-Virtual-Services-before-a--test)
 + [Create Update and Deploy Virtual Service Before a Test](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create,-Update-and-Deploy-Virtual-Service-before-a-test)
 + [Create, Update and Deploy Virtual Service Before any Test from the Class](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create,-Update-and-Deploy-Virtual-Service-before-any-test-from-the-class)
 + [Create and Deploy Virtual Service with RR Pair](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-Virtual-Service-with-RR-pair)
@@ -29,7 +29,7 @@ This section contains examples of common use cases for SV-as-Code. These example
 
 + [Create and Deploy a Virtual Service before a Test](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-a-Virtual-Service-before-a-test) 
 + [Create and Deploy a Virtual Service before Any Test from the Class](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-a-Virtual-Service-before-any-test-from-the-class) 
-+ [Create and Deploy Multiple Virtual Service before a Test](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-multiple-Virtual-Service-before-a-test) 
++ [Create and Deploy Multiple Virtual Services before a Test](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-multiple-Virtual-Services-before-a-test) 
 + [Create and Deploy with VRS](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-with-vrs) 
 + [Create and Deploy with RR Pair](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-with-rr-pair)
 + [Create and Deploy with VSM](https://github.com/CA-DevTest/SV-as-Code-UnitTest/wiki/Create-and-Deploy-with-vsm) 
