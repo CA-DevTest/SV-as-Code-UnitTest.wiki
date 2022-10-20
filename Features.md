@@ -1,6 +1,6 @@
-**SV-as-Code includes the following key features:**
+### **SV-as-Code includes the following key features:**
 
-**Version 1.4.0**
+#### **Version 1.4.0**
 
 Following features are supported with annotations DevTestVirtualServiceV3 and DevTestVirtualServicesV3 and Java API wrapped on Service Virtualization API v3
 
@@ -48,7 +48,7 @@ _**Connect to DevTest configured in SSL mode**_
 
 SV-as-Code lets you connect to the DevTest configure in SSL mode by defining devtest.protocol, devtest.keystore and devtest.keystorePassword properties defined in local-svascode.property file or the parameters defined in DevTestVirtualServer annotation.
 
-**Version 1.3.2**
+#### **Version 1.3.2**
 
 Following features are supported with annotations DevTestVirtualService, DevTestVirtualServices, DevTestVirtualServiceFromVrs and DevTestVirtualServicesFromVrs and Java API wrapped on DevTest Rest Invoke API 
 
