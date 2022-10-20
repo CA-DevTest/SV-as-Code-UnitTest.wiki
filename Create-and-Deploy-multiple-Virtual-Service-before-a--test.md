@@ -1,4 +1,4 @@
-This example explains how multiple virtual services can be created for a single test case.
+This example explains how multiple virtual service can be created for a single test case.
 
 
 ```java
