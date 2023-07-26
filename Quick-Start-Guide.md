@@ -13,7 +13,7 @@ Modify your pom.xml by adding the Broadcom repository:
 	<repositories>
   		<repository>
     		<id>broadcom-artifactory</id>
-    		<name>bintray-ca</name>
+    		<name>Broadcom Central Repo</name>
     		<url>https://packages.broadcom.com/artifactory/sv</url>
   		</repository>
         </repositories>
